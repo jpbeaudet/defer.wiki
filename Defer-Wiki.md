@@ -8,9 +8,9 @@ Welcome to the defer wiki!
 * Add timout delay for function _cb that will fire fallback or errback
 * Add test for timout delay 
 * Add full test for every uses case : 
-1 ~ chain callbacks ~
-2 ~ parrallell callbacks ~
-3 ~ Promises with conditions ~
+** ~ chain callbacks ~
+** ~ parrallell callbacks ~
+** ~ Promises with conditions ~
 * is equal to(string)
 * is not equal
 * is in (string)
