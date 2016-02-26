@@ -11,18 +11,18 @@ Welcome to the defer wiki!
 * * ~ chain callbacks ~
 * * ~ parrallell callbacks ~
 * * ~ Promises with conditions ~
-* is equal to(string)
-* is not equal
-* is in (string)
-* is not in (string)
-* is equal to (int)
-* is not equal to (int)
-* is greater than
-* is not greater than
-* is not lower than
-* is lower than
-* is type
-* is not type
++ is equal to(string)
++ is not equal
++ is in (string)
++ is not in (string)
++ is equal to (int)
++ is not equal to (int)
++ is greater than
++ is not greater than
++ is not lower than
++ is lower than
++ is type
++ is not type
 4 chain promise conditions args
 5 chain/nest promises
 6 Document new exmample for chain/nesting of callback , promises
