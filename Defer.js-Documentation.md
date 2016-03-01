@@ -23,7 +23,8 @@ clone the repo and require index.js:
 ## Usage:
 ###### Chained callbacks (deferred object)
 ###### Parallel callbacks (deferred lists)  
-###### Promises and fallbacks (promises)  
+###### Promises and fallbacks (promises)
+###### Promise logical operator
 ###### Deferred routines (deferred routines)
 ###### Nesting callbacks, promises
 ###### Nesting callbacks, promises and deferred routines
