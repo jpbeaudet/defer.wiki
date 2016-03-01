@@ -10,9 +10,9 @@ Welcome to the defer wiki!
 (LATER) add event emitter for deffered routines
 * Add test for timout delay 
 * Add full test for every uses case : 
-*  ~~ chain callbacks ~~
-* ~~ parrallell callbacks ~~
-* ~~ Promises with conditions ~~
+* ~~chain callbacks~~
+* ~~parrallell callbacks~~
+* ~~Promises with conditions~~
 + is equal to(string)
 + is not equal
 + is in (string)
