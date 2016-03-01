@@ -153,3 +153,7 @@ The difference between chained defers and defered lists is that chain defer wil 
     npm install mocha -g
 ##### then do the following command in the node-modules root 
     mocha
+
+##### License:
+The MIT License (MIT)
+Copyright (c) 2016 Jean-Philippe Beaudet
