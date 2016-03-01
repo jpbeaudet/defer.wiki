@@ -1,22 +1,16 @@
-Welcome to the defer wiki!
+## Welcome to the defer wiki!
 
 # TODOS:
-* ~~Refactor the promises condition to 2 args (operator, value)~~
-* ~~Make a new module object function ot handle conditions operators~~
-* Make a configjs file for _verbose and _timout_delay
+
+* Make a config.js file for _verbose and _timout_delay
 * Add time and elapsed time on _verbose
-* Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
-* (DEV) Add timout delay for function _cb that will fire fallback or errback
-* (FEATURE) add event emitter options for deffered routines
+* (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
+* (DEV) Add timeout delay for function _cb that will fire fallback or errback
+* (FEATURE) add event emitter options for deferred routines
 * (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction
 * (FEATURE) Add a iterator logic to allow the usage of yield
-* (DEV) Add test for timout delay 
+* (DEV) Add test for timeout delay 
 * Add full test for every uses case : 
-* ~~chain callbacks~~
-* ~~parrallell callbacks~~
-* ~~Promises with conditions~~
-+ ~~is equal to(string)~~
-+ ~~is not equal~~
 + is in (string)
 + is not in (string)
 + is equal to (int)
@@ -29,9 +23,20 @@ Welcome to the defer wiki!
 + is not type
 + chain promise conditions args
 + chain/nest promises
-+ routine, nested routine with promises and chain/paralle callback and fallbacks)
-+ Document new exmample for chain/nesting of callback , promises
-+ make an complex emxemple of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
++ routine, nested routine with promises and chain/parallel callback and fallbacks)
++ Document new example for chain/nesting of callback , promises
++ make an complex example of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
 
-# Issues
+# Issues:
 
+# Done:
+* ~~base callbacks~~
+* ~~Base errbacks~~
+* ~~Base promises/fallbacks~~
+* ~~Refactor the promises condition to 2 args (operator, value)~~
+* ~~Make a new module object function ot handle conditions operators~~
+* ~~chain callbacks~~
+* ~~parallel callbacks~~
+* ~~Promises with conditions~~
++ ~~is equal to(string)~~
++ ~~is not equal~~
