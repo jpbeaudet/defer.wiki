@@ -34,9 +34,7 @@
 + Document new example for chain/nesting of callback , promises
 + make an complex example of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
 
-# Issues:
-
-# Done:
+### Done:
 * ~~base callbacks~~
 * ~~Base errbacks~~
 * ~~Base promises/fallbacks~~
@@ -47,3 +45,5 @@
 * ~~Promises with conditions~~
 + ~~is equal to(string)~~
 + ~~is not equal~~
+# Issues:
+
