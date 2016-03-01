@@ -32,3 +32,10 @@ clone the repo and require index.js:
 ###### Nesting callbacks, promises
 ###### Nesting callbacks, promises and deferred routines
 ###### Adding source for routines to fetch their data on the promises results
+
+## Example:
+The main goal of defer.js is to make heavy asynchronous JavaScript easy and allow full automation with very little number of lines of code. It has also the goal to permit fully decentralized automation(even AI) with JavaScript. 
+###### long async script with callback implementation vs defer
+###### automated bot with defer
+###### recursive automation with defer
+###### nesting multiple deferred routines for decentralized automation
