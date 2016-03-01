@@ -2,6 +2,9 @@
 
 # TODOS:
 
+### Feature backlog: 
+
+***
 * Make a config.js file for _verbose and _timout_delay
 * Add time and elapsed time on _verbose
 * (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
