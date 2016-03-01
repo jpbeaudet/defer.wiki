@@ -11,6 +11,9 @@
 * (FEATURE) Add a iterator logic to allow the usage of yield
 * (DEV) Add test for timeout delay 
 * Add full test for every uses case : 
+
+***
+
 + is in (string)
 + is not in (string)
 + is equal to (int)
