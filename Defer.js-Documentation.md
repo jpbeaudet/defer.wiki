@@ -2,6 +2,9 @@
 ***
 #### Author: Jean-Philippe Beaudet@S3R3NITY Technologies
 #### Version: 0.0.1
+#### License: 
+The MIT License (MIT)
+Copyright (c) 2016 Jean-Philippe Beaudet
 ##### Description: 
 Defer.js is a async implementation of twisted.web python type of logic. It add the concept of fallback on promise and condition of success and rejection including all logical operator. With the addition of deferred routines, it become now possible to create full automated, reactive javascript very easily in a very literate way. (inspired from python). 
 ###### It will include:
