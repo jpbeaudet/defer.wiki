@@ -17,6 +17,7 @@ Defer.js is a async implementation of twisted.web python type of logic. It add t
     npm defer
 ###### or (In the mean time):
 clone the repo and require index.js:
+
     var defer = require('pathto/index.js')
     
 
