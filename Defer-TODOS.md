@@ -47,6 +47,3 @@
 * ~~Promises with conditions~~
 + ~~is equal to(string)~~
 + ~~is not equal~~
-
-# Issues:
-
