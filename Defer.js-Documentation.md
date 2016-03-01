@@ -1,0 +1,16 @@
+# Welcome to defer.js documentation section:
+***
+#### Author: Jean-Philippe Beaudet@S3R3NITY Technologies
+#### Version: 0.0.1
+##### Description: 
+Defer.js is a async implementation of twisted.web python type of logic. It add the concept of fallback on promise and condition of success and rejection including all logical operator. With the addition of deferred routines, it become now possible to create full automated, reactive javascript very easily in a very literate way. (inspired from python). 
+###### It will include:
+* Chained callbacks (each output value returned to the next callback)
+* Parallel callbacks ( deferredlist)
+* Nested chained and parallel callbacks
+* Promise with logical operator condition for success and rejection
+* Deferred routines that will include one or more deferred object and/or promises that will fire dynamically depending on their input/output
+* Possibility of including source namespace for args/variables to be fetched on callback, fallback or any condition, permitting to fetch new data on the fly. (Full automation)
+
+## Installation:
+
