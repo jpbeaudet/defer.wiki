@@ -10,7 +10,8 @@
 * (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction
 * (FEATURE) Add a iterator logic to allow the usage of yield
 * (DEV) Add test for timeout delay 
-* Add full test for every uses case : 
+
+### Add full test for every uses case : 
 
 ***
 
