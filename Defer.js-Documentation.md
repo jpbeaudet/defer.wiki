@@ -1,5 +1,4 @@
 # Welcome to defer.js documentation section:
-***
 ###### Author: Jean-Philippe Beaudet@S3R3NITY Technologies
 ###### Version: 0.0.1
 ###### License: 
