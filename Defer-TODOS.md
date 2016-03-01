@@ -35,6 +35,8 @@
 + make an complex example of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
 
 ### Done:
+
+***
 * ~~base callbacks~~
 * ~~Base errbacks~~
 * ~~Base promises/fallbacks~~
