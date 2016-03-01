@@ -27,11 +27,11 @@ Welcome to the defer wiki!
 + is lower than
 + is type
 + is not type
-4 chain promise conditions args
-5 chain/nest promises
-6 routine, nested routine with promises and chain/paralle callback and fallbacks)
-7 Document new exmample for chain/nesting of callback , promises
-8 make an complex emxemple of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
++ chain promise conditions args
++ chain/nest promises
++ routine, nested routine with promises and chain/paralle callback and fallbacks)
++ Document new exmample for chain/nesting of callback , promises
++ make an complex emxemple of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
 
 # Issues
 
