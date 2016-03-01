@@ -12,5 +12,11 @@ Defer.js is a async implementation of twisted.web python type of logic. It add t
 * Deferred routines that will include one or more deferred object and/or promises that will fire dynamically depending on their input/output
 * Possibility of including source namespace for args/variables to be fetched on callback, fallback or any condition, permitting to fetch new data on the fly. (Full automation)
 
-## Installation:
+## Installation: (npm coming soon !):
+###### With npm:
+    npm defer
+###### or (In the mean time):
+clone the repo and require index.js:
+    var defer = require('pathto/index.js')
+    
 
