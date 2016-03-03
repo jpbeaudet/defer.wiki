@@ -10,6 +10,7 @@
 * (PRIME) Make the addCallback,addFallback and addErrback to return deferred object for piling( d,addCallback().addErrback ect..)
 * (PRIME) Add a iterator logic to allow the usage of yield https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators
 * (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
+* (FEATURE) Add .catch and .then method for routines customization
 * (FEATURE) add event emitter options for deferred routines
 * (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction (addPromises.fetchArgs addPromises.fetchSource or something like that)
 * (DEV) Make a config.js file for _verbose and _timout_delay
