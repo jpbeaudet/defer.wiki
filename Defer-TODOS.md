@@ -5,12 +5,13 @@
 ### Feature backlog: 
 
 ***
+* (PRIME) Make a <deferred>.done value on end of final result( last callback or all callback resolved) without err (errbacks)
 * Make a config.js file for _verbose and _timout_delay
 * Add time and elapsed time on _verbose
 * (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
 * (DEV) Add timeout delay for function _cb that will fire fallback or errback
 * (FEATURE) add event emitter options for deferred routines
-* (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction
+* (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction (addPromises.fetchArgs addPromises.fetchSource or something like that)
 * (FEATURE) Add a iterator logic to allow the usage of yield
 * (DEV) Add test for timeout delay 
 
