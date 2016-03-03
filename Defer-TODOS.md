@@ -6,6 +6,8 @@
 
 ***
 * (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) without err (errbacks)
+* (PRIME) Ensure that return value (if provided) is returned 
+* (PRIME) Make the addCallback,addFallback and addErrback to return deferred object for piling( d,addCallback().addErrback ect..)
 * (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
 * (FEATURE) add event emitter options for deferred routines
 * (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction (addPromises.fetchArgs addPromises.fetchSource or something like that)
