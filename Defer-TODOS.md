@@ -18,17 +18,17 @@
 
 ***
 
-+ is in (string)
-+ is not in (string)
-+ is equal to (int)
-+ is not equal to (int)
-+ is greater than
-+ is not greater than
-+ is not lower than
-+ is lower than
-+ is type
-+ is not type
-+ chain promise conditions args
++ ~~is in (string)~~
++ ~~is not in (string)~~
++ ~~is equal to (int)~~
++ ~~is not equal to (int)~~
++ ~~is greater than~~
++ ~~is not greater than~~
++ ~~is not lower than~~
++ ~~is lower than~~
++ ~~is type~~
++ ~~is not type~~
++ ~~chain promise conditions args~~
 + chain/nest promises
 + routine, nested routine with promises and chain/parallel callback and fallbacks)
 + Document new example for chain/nesting of callback , promises
