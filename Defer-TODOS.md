@@ -36,19 +36,6 @@
 
 ***
 
-+ ~~is in (string)~~
-+ ~~is not in (string)~~
-+ ~~is equal to (int)~~
-+ ~~is not equal to (int)~~
-+ ~~is greater than~~
-+ ~~is not greater than~~
-+ ~~is not lower than~~
-+ ~~is lower than~~
-+ ~~is type~~
-+ ~~is not type~~
-+ ~~chain promise conditions args~~
-+ ~~chain/nest promises~~
-+ ~~routine, nested routine with promises and chain/parallel callback and fallbacks)~~
 + Document new example for chain/nesting of callback , promises
 + make an complex example of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
 
@@ -65,3 +52,16 @@
 * ~~Promises with conditions~~
 + ~~is equal to(string)~~
 + ~~is not equal~~
++ ~~is in (string)~~
++ ~~is not in (string)~~
++ ~~is equal to (int)~~
++ ~~is not equal to (int)~~
++ ~~is greater than~~
++ ~~is not greater than~~
++ ~~is not lower than~~
++ ~~is lower than~~
++ ~~is type~~
++ ~~is not type~~
++ ~~chain promise conditions args~~
++ ~~chain/nest promises~~
++ ~~routine, nested routine with promises and chain/parallel callback and fallbacks)~~
