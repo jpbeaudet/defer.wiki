@@ -5,7 +5,7 @@
 ### Feature backlog: 
 
 ***
-###### V 1.0.0
+###### V 0.0.1
 
 * (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) without err (errbacks)
 * (PRIME) Ensure that return value (if provided) is returned 
@@ -13,12 +13,12 @@
 * (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
 * (FEATURE) Add .catch and .then method for routines customization
 
-###### V 1.0.1
+###### V 0.1.1
 
 * (PRIME) Add a iterator logic to allow the usage of yield https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators
 * (EVAL) Add a decorator logic to wrap deferred() for the use of yield. (The idea is to change the behavior of the function in which the deferred is declared to act as a iterator returned by deferred object) then yield will act as a next() call to the iterator object consisting of callbacks, fallbacks, errbacks and promises , nested or not
 
-###### V 1.0.2
+###### V 0.1.2
 
 * (FEATURE) add event emitter options for deferred routines
 * (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction (addPromises.fetchArgs addPromises.fetchSource or something like that)
@@ -26,6 +26,11 @@
 * (DEV) Add time and elapsed time on _verbose
 * (DEV) Add timeout delay for function _cb that will fire fallback or errback
 * (DEV) Add test for timeout delay 
+
+###### V 1.0.0
+
+* Publish to npm
+* Get peer review from js community and twisted.web python community
 
 ### Add full test for every uses case : 
 
