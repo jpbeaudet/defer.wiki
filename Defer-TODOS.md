@@ -22,10 +22,10 @@
 
 * (FEATURE) add event emitter options for deferred routines
 * (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction (addPromises.fetchArgs addPromises.fetchSource or something like that)
-* (DEV) Make a config.js file for _verbose and _timout_delay
-* (DEV) Add time and elapsed time on _verbose
-* (DEV) Add timeout delay for function _cb that will fire fallback or errback
-* (DEV) Add test for timeout delay 
+* (DEV) Make a config.js file 
+* (DEV) Add time and elapsed, memory usages time on _verbose for benchmark
+* (EVAL) Add timeout delay for function _cb that will fire fallback or errback
+* (EVAL) Add test for timeout delay 
 
 ###### V 1.0.0
 
