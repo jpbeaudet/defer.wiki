@@ -48,7 +48,7 @@
 + ~~is not type~~
 + ~~chain promise conditions args~~
 + ~~chain/nest promises~~
-+ routine, nested routine with promises and chain/parallel callback and fallbacks)
++ ~~routine, nested routine with promises and chain/parallel callback and fallbacks)~~
 + Document new example for chain/nesting of callback , promises
 + make an complex example of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
 
