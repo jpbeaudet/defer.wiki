@@ -31,6 +31,7 @@
 
 * Publish to npm
 * Get peer review from js community and twisted.web python community
+* Make a comphreansive documentation in github, npm page and my website
 
 ### Add full test for every uses case : 
 
