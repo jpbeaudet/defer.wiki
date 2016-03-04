@@ -9,7 +9,7 @@
 * (PRIME) Ensure that return value (if provided) is returned 
 * (PRIME) Make the addCallback,addFallback and addErrback to return deferred object for piling( d,addCallback().addErrback ect..)
 * (PRIME) Add a iterator logic to allow the usage of yield https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators
-* (EVAL) Add a decorator logic to wrap deferred() for the use of yield. (The idea is to change the behavior of the function inwhich the deferred is declared to act as a itrator returned by deferred object)
+* (EVAL) Add a decorator logic to wrap deferred() for the use of yield. (The idea is to change the behavior of the function in which the deferred is declared to act as a iterator returned by deferred object) then yield will act as a next() call to the iterator object consisting of callbacks, fallbacks, errbacks and promises , nested or not
 * (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
 * (FEATURE) Add .catch and .then method for routines customization
 * (FEATURE) add event emitter options for deferred routines
