@@ -6,7 +6,8 @@
 
 ***
 ###### For V 1.0.0
-* (PRIME) Add the custom js method as promise. the cutom method emust return a boolean and optionally a return value.  
+* (PRIME) Add the custom js method as promise. the cutom method emust return a boolean and optionally a return value. 
+* (PRIME) Add regepx as a comparator that could match exact or part value as true/false
 * (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) to run a  final set of strategies that will route a new code blocks at the end of a final action via callback,fallback,errback logic.
 * (PRIME) Ensure that return value (if provided) is returned at the .done() for usage of final return value. 
 * (PRIME) Make the addCallback,addFallback and addErrback to return its own deferred object for piling( d,addCallback().addErrback ect..) for easier use. 
