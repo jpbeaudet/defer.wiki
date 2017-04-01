@@ -1,11 +1,11 @@
-## Prparation for making it a framework
+## Preparation for making it a framework
 
 # TODOS:
 
 ### Feature backlog: 
 
 ***
-###### V 0.0.1
+###### For V 1.0.0
 * (PRIME) Add the custom js method as promise. the cutom method emust return a boolean and optionally a return value.  
 * (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) to run a  final set of strategies that will route a new code blocks at the end of a final action via callback,fallback,errback logic.
 * (PRIME) Ensure that return value (if provided) is returned at the .done() for usage of final return value. 
