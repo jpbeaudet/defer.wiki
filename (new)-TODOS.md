@@ -12,7 +12,8 @@
 * (PRIME) Make the addCallback,addFallback and addErrback to return its own deferred object for piling( d,addCallback().addErrback ect..) for easier use. 
 * (PRIME) Add "strategies" as a template for a set of assertion (basic, custom js method) that can be declared as code "blocks" and even refer to "blocks" for data handling via the custom js methods implementation. 
 * (PRIME) Integrate "event-blocks" and "triggers" and the logic to bing a set of "event-blocks" to trigger via an input value. "event-blocks" are declared the same way as normal "blocks" and their return value is parsed via its own declareed set of "strategies" are bound to a data input. Event will then react to triggers and run their according set of blocks that will themselves routes themselves using the strategies on return value of each step of the way. 
-* (FEATURE) Add .catch and .then method for routines customization
+* (FEATURE) Add .catch for better error handling that will use currrent valid errback or default (or GLOBAL) errback strategy and run the according "blocks". 
+* (FEATURE) Add .then method as the near equivalent of .done() that will accept meta-class, class and custom blocks or custom js methods as parameters and will run it. 
 
 ###### V 0.1.1
 
