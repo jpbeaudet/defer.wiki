@@ -47,7 +47,11 @@ The structure allows a a way to use code blocks and promise assertion in a templ
 ###### "Blocks" : code blocks with a namespace declared once and built as a protoype
 ###### "event-blocks" : special kind of code blocks that will use a switch case for event handling. (the switch is basically an array of case that will be built on the fly and can be modified ) it will be possible to push or remove events from case list on the fly refering to the orrect template prototypes.
 ###### "strategies" " special kind of blocks that must absolutly return a final value as a boolean. It is declared the same way as blocks and can chain multiple deferred and use itself external strategies blocks or code blocks or event-blocks
-###### nesting multiple deferred routines for decentralized automation
+###### "injectors" : 
+###### "emitters" : 
+###### "meta-class" : 
+###### "class" : 
+###### "global strategy" : 
 
 ## Example:
 The main goal of defer.js is to make heavy asynchronous JavaScript easy and allow full automation with very little number of lines of code. It has also the goal to permit fully decentralized automation(even AI) with JavaScript. 
