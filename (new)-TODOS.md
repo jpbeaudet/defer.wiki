@@ -19,22 +19,15 @@
 * (EVAL) Add a decorator logic to wrap : meta-class, class, blocks, event-blocks, triggers, strategies, global-strategy , injectors, emitter; that will save as prototypes for easier use and declaration
 * (FEATURE) Add an "injector" blocks as a way for any methods to take args and/or conditions on the fly from any data sources(db queries, push/pull api, endpoints ect..) and bind them the same way as "strategies". They will act on the input value instead of return value. 
 * (FEATURE) Add an "emitters" type of blocks that will handle custom event routing that will accept any type of blocks in a switch case. 
-###### V 0.1.2
-
-* (FEATURE) add event emitter options for deferred routines
-* (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction (addPromises.fetchArgs addPromises.fetchSource or something like that)
 * (DEV) Make a config.js file 
 * (DEV) Add time and elapsed, memory usages time on _verbose for benchmark
-* (EVAL) Add timeout delay for function _cb that will fire fallback or errback
-* (EVAL) Add test for timeout delay 
-
-###### V 1.0.0
-
-* Publish to npm
-* Get peer review from js community and twisted.web python community
-* Make a comphreansive documentation in github, npm page and my website
+* (DEV) Add timeout delay for function _cb that will fire fallback or errback
+* (DEV) Add test for timeout delay 
 
 ### Add full test for every uses case : 
+* (DEV) add global strategies fro error handling of:
+* (DEV) input value type, as content is not null ect...
+* (DEV) correct .catch() of any error coming from outside code of provided custom methods
 
 ***
 
