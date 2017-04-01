@@ -1,4 +1,4 @@
-## Welcome to the defer wiki!
+## Prparation for making it a framework
 
 # TODOS:
 
@@ -6,11 +6,11 @@
 
 ***
 ###### V 0.0.1
-
-* (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) without err (errbacks)
-* (PRIME) Ensure that return value (if provided) is returned 
-* (PRIME) Make the addCallback,addFallback and addErrback to return deferred object for piling( d,addCallback().addErrback ect..)
-* (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
+* (PRIME) Add the custom js method as promise. the cutom method emust return a boolean and optionally a return value.  
+* (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) to run a  final set of strategies that will route a new code blocks at the end of a final action via callback,fallback,errback logic.
+* (PRIME) Ensure that return value (if provided) is returned at the .done() for usage of final return value. 
+* (PRIME) Make the addCallback,addFallback and addErrback to return its own deferred object for piling( d,addCallback().addErrback ect..) for easier use. 
+* (PRIME) Add "strategies" as a template for a set of assertion (basic, custom js method) that can be declared as code "blocks" and even refer to "blocks" for data handling via the custom js methos implementation. 
 * (FEATURE) Add .catch and .then method for routines customization
 
 ###### V 0.1.1
