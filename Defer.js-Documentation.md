@@ -22,13 +22,15 @@ It is currently the goal to refactor it to become a usable lightweight framework
 * will accept custom js methods and regexp and code blocks (strategies) as promise condition. 
 * it will be optimized via prototypes, multi-threads, and generator/iterators usages
 
-## Installation: (npm coming soon !):
-###### With npm:
-    npm defer
+## Installation: (for the moment)
 ###### or (In the mean time):
 clone the repo and require index.js:
 
+````
     var defer = require('pathto/index.js')
+````
+
+(browser side usage will be implemented via a worker file that will need to be initiated (( mainly to try and adapt to angular type of programming)) )
 
 ## Usage:
 ###### Chained callbacks (deferred object)
