@@ -19,6 +19,7 @@
 * (EVAL) Add a decorator logic to wrap : meta-class, class, blocks, event-blocks, triggers, strategies, global-strategy , injectors, emitter; that will save as prototypes for easier use and declaration
 * (FEATURE) Add an "injector" blocks as a way for any methods to take args and/or conditions on the fly from any data sources(db queries, push/pull api, endpoints ect..) and bind them the same way as "strategies". They will act on the input value instead of return value. 
 * (FEATURE) Add an "emitters" type of blocks that will handle custom event routing that will accept any type of blocks in a switch case. 
+* (FEATURE) add the possibility to unbind and bind new promise(or strategies) to previous blocks, add the possibility to bind or unbind "injectors", "emitters" "strategies" on "event-blocks" 
 * (DEV) Make a config.js file 
 * (DEV) Add time and elapsed, memory usages time on _verbose for benchmark
 * (DEV) Add timeout delay for function _cb that will fire fallback or errback
