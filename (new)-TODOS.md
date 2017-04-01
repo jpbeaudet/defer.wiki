@@ -32,10 +32,12 @@
 ***
 
 + Document new example for chain/nesting of callback , promises
-+ make an complex example of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
++ Docuement new blocks and code structures
++ make an complex example of a recursive program using the blocks templating
 
 ### Done:
 
+#### (old)
 ***
 * ~~base callbacks~~
 * ~~Base errbacks~~
@@ -60,3 +62,6 @@
 + ~~chain promise conditions args~~
 + ~~chain/nest promises~~
 + ~~routine, nested routine with promises and chain/parallel callback and fallbacks)~~
+
+#### (new)
+
