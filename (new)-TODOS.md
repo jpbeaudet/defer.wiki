@@ -14,6 +14,8 @@
 * (PRIME) Integrate "event-blocks" and "triggers" and the logic to bing a set of "event-blocks" to trigger via an input value. "event-blocks" are declared the same way as normal "blocks" and their return value is parsed via its own declareed set of "strategies" are bound to a data input. Event will then react to triggers and run their according set of blocks that will themselves routes themselves using the strategies on return value of each step of the way. 
 * (FEATURE) Add .catch for better error handling that will use currrent valid errback or default (or GLOBAL) errback strategy and run the according "blocks". 
 * (FEATURE) Add .then method as the near equivalent of .done() that will accept meta-class, class and custom blocks or custom js methods as parameters and will run it. 
+* (PRIME) Add a iterator/generator logic to allow the usage of yield inside of code blocks (will act as a .next() at resolution of a code "blocks" and will parse the current return value normally) and use the yield inside the resolution methods. Finally change the resolution queue object in a generator for optimization. 
+(https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)
 
 ###### V 0.1.1
 
