@@ -6,6 +6,8 @@ The MIT License (MIT)
 Copyright (c) 2016 Jean-Philippe Beaudet
 ###### Description: 
 Defer.js is a async implementation of twisted.web python type of logic. It add the concept of fallback on promise and condition of success and rejection including all logical operator. With the addition of deferred routines, it become now possible to create full automated, reactive javascript very easily in a very literate way. (inspired from python). 
+
+It is currently the goal to refactor it to become a usable lightweight framework for full automation. 
 ###### It will include:
 * Chained callbacks (each output value returned to the next callback)
 * Parallel callbacks ( deferredlist)
@@ -13,6 +15,9 @@ Defer.js is a async implementation of twisted.web python type of logic. It add t
 * Promise with logical operator condition for success and rejection
 * Deferred routines that will include one or more deferred object and/or promises that will fire dynamically depending on their input/output
 * Possibility of including source namespace for args/variables to be fetched on callback, fallback or any condition, permitting to fetch new data on the fly. (Full automation)
+* template types for code blocks, promise assertion code blocks and all sort of prototypes to handle smart routing and for easier structuring of the code with very few lines of codes. 
+* decorators for easier declaration of a blocks type
+* event driven implementation with event blocks and triggers, injectors and emitters that will implement the full deferred/promise routing logic.
 
 ## Installation: (npm coming soon !):
 ###### With npm:
