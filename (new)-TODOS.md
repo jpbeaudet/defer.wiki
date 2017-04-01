@@ -16,8 +16,9 @@
 * (FEATURE) Add .then method as the near equivalent of .done() that will accept meta-class, class and custom blocks or custom js methods as parameters and will run it. 
 * (PRIME) Add a iterator/generator logic to allow the usage of yield inside of code blocks (will act as a .next() at resolution of a code "blocks" and will parse the current return value normally) and use the yield inside the resolution methods. Finally change the resolution queue object in a generator for optimization. 
 (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators)
-* (EVAL) Add a decorator logic to wrap : meta-class, class, blocks, event-blocks, triggers, strategies, global-strategy , injectors ; that will save as prototypes for easier use and declaration
+* (EVAL) Add a decorator logic to wrap : meta-class, class, blocks, event-blocks, triggers, strategies, global-strategy , injectors, emitter; that will save as prototypes for easier use and declaration
 * (FEATURE) Add an "injector" blocks as a way for any methods to take args and/or conditions on the fly from any data sources(db queries, push/pull api, endpoints ect..) and bind them the same way as "strategies". They will act on the input value instead of return value. 
+* (FEATURE) Add an "emitters" type of blocks that will handle custom event routing that will accept any type of blocks in a switch case. 
 ###### V 0.1.2
 
 * (FEATURE) add event emitter options for deferred routines
