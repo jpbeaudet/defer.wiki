@@ -1,0 +1,68 @@
+## Welcome to the defer wiki!
+
+# TODOS:
+
+### Feature backlog: 
+
+***
+###### V 0.0.1
+
+* (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) without err (errbacks)
+* (PRIME) Ensure that return value (if provided) is returned 
+* (PRIME) Make the addCallback,addFallback and addErrback to return deferred object for piling( d,addCallback().addErrback ect..)
+* (PRIME) Add deferred routines (set of deferred object to run on callback,fallback and errbacks conditions)
+* (FEATURE) Add .catch and .then method for routines customization
+
+###### V 0.1.1
+
+* (PRIME) Add a iterator logic to allow the usage of yield https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_Generators
+* (EVAL) Add a decorator logic to wrap deferred() for the use of yield. (The idea is to change the behavior of the function in which the deferred is declared to act as a iterator returned by deferred object) then yield will act as a next() call to the iterator object consisting of callbacks, fallbacks, errbacks and promises , nested or not
+
+###### V 0.1.2
+
+* (FEATURE) add event emitter options for deferred routines
+* (FEATURE) add a way for routines and promise to take args and/or conditions on the fly from db or interaction (addPromises.fetchArgs addPromises.fetchSource or something like that)
+* (DEV) Make a config.js file 
+* (DEV) Add time and elapsed, memory usages time on _verbose for benchmark
+* (EVAL) Add timeout delay for function _cb that will fire fallback or errback
+* (EVAL) Add test for timeout delay 
+
+###### V 1.0.0
+
+* Publish to npm
+* Get peer review from js community and twisted.web python community
+* Make a comphreansive documentation in github, npm page and my website
+
+### Add full test for every uses case : 
+
+***
+
++ Document new example for chain/nesting of callback , promises
++ make an complex example of a recursive program using nested callback, promises. Write a testes and functional version in normal callback approach and one in nested approach
+
+### Done:
+
+***
+* ~~base callbacks~~
+* ~~Base errbacks~~
+* ~~Base promises/fallbacks~~
+* ~~Refactor the promises condition to 2 args (operator, value)~~
+* ~~Make a new module object function ot handle conditions operators~~
+* ~~chain callbacks~~
+* ~~parallel callbacks~~
+* ~~Promises with conditions~~
++ ~~is equal to(string)~~
++ ~~is not equal~~
++ ~~is in (string)~~
++ ~~is not in (string)~~
++ ~~is equal to (int)~~
++ ~~is not equal to (int)~~
++ ~~is greater than~~
++ ~~is not greater than~~
++ ~~is not lower than~~
++ ~~is lower than~~
++ ~~is type~~
++ ~~is not type~~
++ ~~chain promise conditions args~~
++ ~~chain/nest promises~~
++ ~~routine, nested routine with promises and chain/parallel callback and fallbacks)~~
