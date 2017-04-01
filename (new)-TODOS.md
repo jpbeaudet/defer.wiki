@@ -10,7 +10,8 @@
 * (PRIME) Make a ReturnValue.done(<do something here>),deferred_lists_returnValue.done(<do something here>) value on end of final result( last callback or all callback resolved) to run a  final set of strategies that will route a new code blocks at the end of a final action via callback,fallback,errback logic.
 * (PRIME) Ensure that return value (if provided) is returned at the .done() for usage of final return value. 
 * (PRIME) Make the addCallback,addFallback and addErrback to return its own deferred object for piling( d,addCallback().addErrback ect..) for easier use. 
-* (PRIME) Add "strategies" as a template for a set of assertion (basic, custom js method) that can be declared as code "blocks" and even refer to "blocks" for data handling via the custom js methos implementation. 
+* (PRIME) Add "strategies" as a template for a set of assertion (basic, custom js method) that can be declared as code "blocks" and even refer to "blocks" for data handling via the custom js methods implementation. 
+* (PRIME) Integrate "event-blocks" and "triggers" and the logic to bing a set of "event-blocks" to trigger via an input value. "event-blocks" are declared the same way as normal "blocks" and their return value is parsed via its own declareed set of "strategies" are bound to a data input. Event will then react to triggers and run their according set of blocks that will themselves routes themselves using the strategies on return value of each step of the way. 
 * (FEATURE) Add .catch and .then method for routines customization
 
 ###### V 0.1.1
